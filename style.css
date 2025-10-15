@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap');
+
+body {
+    background: linear-gradient(135deg, #000000, #b31217);
+    font-family: 'Orbitron', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+/* Main form container */
+.form-section {
+    width: 100%;
+    max-width: 420px;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 40px 30px;
+    box-shadow: 0 8px 32px rgba(255, 0, 0, 0.25);
+}
+
+/* Title */
+.form-section h1 {
+    text-align: center;
+    color: #ff4b4b;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 10px rgba(255, 0, 0, 0.5);
+}
+
+/* Labels */
+.form-body label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #f5f5f5;
+    font-weight: 600;
+}
+
+/* Input fields */
+.form-body input,
+.form-body textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    outline: none;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.form-body input:focus,
+.form-body textarea:focus {
+    box-shadow: 0 0 10px #ff0000;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Submit button */
+.submitbtn {
+    margin-top: 20px;
+    width: 100%;
+    background: linear-gradient(135deg, #b31217, #e52d27);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.submitbtn:hover {
+    background: linear-gradient(135deg, #e52d27, #b31217);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 0, 0, 0.4);
+}
+
+/* Warning message */
+#warning {
+    text-align: center;
+    color: #ff4b4b;
+    font-weight: bold;
+    margin-top: 15px;
+    letter-spacing: 1px;
+}
